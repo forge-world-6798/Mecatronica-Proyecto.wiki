@@ -4,6 +4,5 @@ Here we will explain in the different sections about or project and all other de
 
 * [Initial Objectives](https://github.com/forge-world-6798/Mecatronica-Proyecto/wiki/Initial-Objectives)
 * [Development](https://github.com/forge-world-6798/Mecatronica-Proyecto/wiki/Development)
-* Link
-* Link
-* Link
+* [Documentation](https://github.com/forge-world-6798/Mecatronica-Proyecto/wiki/Documentation)
+* [Proyect Context and other information]()
