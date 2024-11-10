@@ -7,3 +7,4 @@ Here we will describe the original plan and objectives for this project
 - [ ]  STL cabeza
 - [ ]  Frontend ESP
 - [ ]  Andar
+- [ ]  Bateria robot - 1000 mha
