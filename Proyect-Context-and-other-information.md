@@ -1,1 +1,1 @@
-Here will go lore and other data
+The idea of the project appeared when our teacher showed us the projects of previous years, seeing the liberty the previous students had gave us the idea to make something we would enjoy and have fun with. 
