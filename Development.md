@@ -1,6 +1,55 @@
 ## 3D design
 
 ## Hardware design
+### Materials Used
+- ESP32CAM
+- 9gServos
+- Perfboard
+- Connector pins
+- Multicolor wires
+- Bit of elbow grease
+
+### Building a prototype
+#### 3D Printing
+
+To start working on the project we first printed the standard version of the otto ninja.
+It took two prints, one for the body and one for the wheels. We recommend printing without supports and with default infill.
+
+[ADD CURA SCREENSHOT]
+#### Assembly
+
+To build the project we just follow the instructions of the otto project [ADD LINK] as they are concise and well laid out. 
+
+[ADD PDF SCREENSHOT]
+#### Building a PCB
+
+To more power the ESP board and to connect all the components easily we decided to build our own PCB, this was however a lengthier process than originally expected.
+
+Our first plan to power the board was to use a 9V battery and a circuit like this to drop down the voltage to 5V. But testing on a breadboard proved that the amperage was not enough to power the board, much less to power the board and motors as originally planned.
+
+[ADD CIRCUIT IMAGE][ADD BREADBOARD IMAGE]
+
+Seeing this, we pivoted to using a portable phone battery, which already has the required voltage and simplifies the wiring. This is the perfboard we made after this change.
+
+[ADD CIRCUIT IMAGE][ADD PERFBOARD PHOTOS]
+
+### Building the final version
+#### 3D Printing
+
+After receiving the new designs for the body we once again printed them with the same parameters, and encountered no problems.
+[ADD CURA SCREENSHOT]
+#### Painting
+
+This step is optional, but to more closely resemble the original inspiration for the project we used an airbrush and a couple miniature painting techniques to give a coat of paint to the boring plastic.
+
+[ADD PROGRESS PICTURE] [ADD FINISHED PICTURE]
+
+#### Upgrading the PCB
+
+Still, sometimes the servos would give out and not move enough, so a small change was made to the board to use two power sources, one for the ESP, and one for the servos with higher voltage.
+
+[ADD CIRCUIT IMAGE][ADD PERFBOARD PHOTOS]
+
 
 ## Software development
 
