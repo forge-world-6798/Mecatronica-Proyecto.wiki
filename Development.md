@@ -53,6 +53,6 @@ Still, sometimes the servos would give out and not move enough, so a small chang
 
 ## Software development
 
-[[File:https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/camDevSecond1.mp4|640px|center]]
+[![Everything Is AWESOME](https://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Everything Is AWESOME")
 
 ## Tests
