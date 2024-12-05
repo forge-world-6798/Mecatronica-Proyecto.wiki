@@ -55,9 +55,24 @@ Still, sometimes the servos would give out and not move enough, so a small chang
 
 Our objective was to control the robot remotely and notbwith a controller attached that is why we bought the ESP32 board.
 
+### Connectivity
+
 With that in mind we arrive at our first decisión: use Bluetooth or Wifi. If we use Bluetooth we can attach a Bluetooth controller and call it a day, but that way it is really difficult to work with the camera. So in reality we only had one choice from the start, to use WiFi.
 
 Now going with the WiFi router we have to decide again between 2 possible options: connect to an existing WiFi or create an access point in the ESP32. Both options are valid, but the first one comes with a big drawback for us, and that is the necessity to flash the ESP32 whenever we switch places and also that we cannot connect to the university wifi without a lot of hassle.
+
+With all of this sorted out we can continue to program knowing that we are gonna use WiFi in AP mode.
+
+We just set up the AP in the ESP32 as follows:
+
+CODE HERE
+
+And start it with the next lines:
+
+CODE HERE
+
+### Control It from a Webpage
+
 
 
 ### Videos to add later
