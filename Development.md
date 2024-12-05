@@ -77,6 +77,18 @@ Now we know how to connect to the ESP32 from a computer or phone without using a
 
 In order to display something we will need to use HTML and CSS to create the basic frontend and then JavaScript to send data to the ESP32 and to increase that basic functionality.
 
+Thankfully there are múltiple examples of how to control a motor from a Webpage
+
+VIDEO HERE
+
+or how to display the camera imagen
+
+VIDEO HERE
+
+After trying multiple examples we reached the conclusión that none of them were what we were looking for, ones because they were not expandible at all and others because of the sheer amount of lines of code required (more than 3.000). So we just took some ideas from here and there, like the ability to rotate the imagen in the Webpage and not in the ESP32.
+
+Looking for something simple and asyncronous we found that AsyncronousWebsockets was what we wanted, because they can be implemented in just a couple of lines of code and is "infinitely" expandible and also can be connected to the frontend just as simple.
+
 ### Videos to add later
 
 ![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/Test1.mp4)
