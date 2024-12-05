@@ -121,18 +121,29 @@ Now the pipeline was as follows:
 
 Frontend request photo -> Backend websocket recieves (Take photo) -> Takes photo and convertd it to base64 -> Sends the photo to the Frontend -> Frontend decodes it and sets it as the background -> Repeat every 100 ms
 
-One issue that you may have thought off is that "can the ESP32 send HD imagen at 10 FPS?". And the answer is no, not even close. Using the example code it is capable of doing it but with the images approach it cannot.
+WE COULD ADD A DIAGRAM HERE
+
+One issue that you may have thought off is that "can the ESP32 send HD image at 10 FPS?". And the answer is no, not even close. Using the example code it is capable of doing it but with the images approach it cannot.
 
 The solution, reduce the quality of the image to PUT RESOLUTION HERE. This solves most of the problems, but if the WiFi connection fails a bit the frontend image can flicker because of images being corrupt. This can be seen in the videos below.
 
-ADD VISEOS HERE
+ADD VIDEOS HERE
 
 #### Building the Webpage 
 
-I will not enter into much detail in this section because most of the stuff is basic html and CSS, but to do a recap here are the most importants parts:
+I will not enter into much detail in this section because most of the stuff is basic html and CSS, but to do a recap here are the most important parts:
 
 * The camera image is the background and a JS script updates it every 0.1 seconds
-* On top of the image there is custom made svg that tries to simulate a camera visor. This svg can chage from white to black with a button.
+* On top of the image there is custom made svg that tries to simulate a camera visor. This svg can change from white to black with a button.
+
+<p align="center">
+  <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/svg/camera_overlay_black.svg" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/svg/camera_overlay_white.svg" />
+</p>
+
 * A theme switcher button. Changes all black components to white and the opposite. It is also custom made.
 * A rotate image button that rotates the image 180 degrees. It is also custom made.
 * A clock. It tells time.
