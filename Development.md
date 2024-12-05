@@ -55,9 +55,17 @@ Still, sometimes the servos would give out and not move enough, so a small chang
 
 Our objective was to control the robot remotely and not with a controller attached that is why we bought the ESP32 board.
 
+### Arduino libraries needed
+
+* [AsyncTCP](https://github.com/dvarrel/AsyncTCP) by dvarrel
+* [ESP Async WebServer](https://github.com/mathieucarbou/ESPAsyncWebServer) by Me-No-Dev
+* [ESP32Servo](https://madhephaestus.github.io/ESP32Servo/annotated.html) by Kevin Harrington, John K. Bennet
+* [EspSoftwareSerial](https://github.com/plerup/espsoftwareserial/) by Dirk Kaar, Peter Lerup
+* [OttoDIYLib](https://github.com/OttoDIY/OttoDIYLib) by Otto DIY, Camilo Parra Palacio
+
 ### Connectivity
 
-With that in mind we arrive at our first decission: use Bluetooth or Wifi. If we use Bluetooth we can attach a Bluetooth controller and call it a day, but that way it is really difficult to work with the camera. So in reality we only had one choice from the start, to use WiFi.
+With that in mind we arrive at our first decision: use Bluetooth or Wifi. If we use Bluetooth we can attach a Bluetooth controller and call it a day, but that way it is really difficult to work with the camera. So in reality we only had one choice from the start, to use WiFi.
 
 Now going with the WiFi router we have to decide again between 2 possible options: connect to an existing WiFi or create an access point in the ESP32. Both options are valid, but the first one comes with a big drawback for us, and that is the necessity to flash the ESP32 whenever we switch places and also that we cannot connect to the university wifi without a lot of hassle.
 
@@ -116,7 +124,7 @@ https://github.com/user-attachments/assets/13dba466-342e-444c-b3c0-d91ffa85172c
 
 After trying multiple examples we reached the conclussion that none of them were what we were looking for, ones because they were not expandable at all and others because of the sheer amount of lines of code required (more than 3.000). So we just took some ideas from here and there, like the ability to rotate the image in the Webpage and not in the ESP32.
 
-Looking for something simple and asyncronous we found that AsyncronousWebsockets was what we wanted, because they can be implemented in just a couple of lines of code and is "infinitely" expandable and also can be connected to the frontend just as simple.
+Looking for something simple and asynchronous we found that Asynchronous Websockets was what we wanted, because they can be implemented in just a couple of lines of code and is "infinitely" expandable and also can be connected to the frontend just as simple.
 
 Now with the ability to send data from the ESP32 to the Webpage we can start to try to display an image.
 
@@ -134,7 +142,7 @@ WE COULD ADD A DIAGRAM HERE
 
 One issue that you may have thought off is that "can the ESP32 send HD image at 10 FPS?". And the answer is no, not even close. Using the example code it is capable of doing it but with the images approach it cannot.
 
-The solution, reduce the quality of the image to PUT RESOLUTION HERE. This solves most of the problems, but if the WiFi connection fails a bit the frontend image can flicker because of images being corrupt. This can be seen in the videos below.
+The solution, reduce the quality of the image to 352 x 288. This solves most of the problems, but if the WiFi connection fails a bit the frontend image can flicker because of images being corrupt. This can be seen in the videos below.
 
 https://github.com/user-attachments/assets/8c226172-a91c-4de7-b8b0-7e45f367509d
 
@@ -232,7 +240,7 @@ The first approach at moving it was using the Otto library as this robot is simi
 
 https://github.com/user-attachments/assets/5a7f1507-39f3-46e1-b10d-4e083d7ae4e3
 
-ADD VIDEOS HERE videoTesting6
+Uploading videosTesting6.mp4…
 
 But we wanted to move a little bit more fluidly so our next objective was to make the robot move as the one it is based on, the Otto Ninja.
 
