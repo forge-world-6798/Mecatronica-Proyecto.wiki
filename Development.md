@@ -53,6 +53,6 @@ Still, sometimes the servos would give out and not move enough, so a small chang
 
 ## Software development
 
-[![Everything Is AWESOME](https://i.sstatic.net/q3ceS.png)](https://youtu.be/StTqXEQ2l-Y?t=35s "Everything Is AWESOME")
+[![Little red riding hood](https://i.sstatic.net/XCRlR.png)](https://vimeo.com/3514904 "Little red riding hood - Click to Watch!")
 
 ## Tests
