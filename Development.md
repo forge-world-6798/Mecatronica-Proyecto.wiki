@@ -157,11 +157,11 @@ I will not enter into much detail in this section because most of the stuff is b
 * A rotate image button that rotates the image 180 degrees. It is also custom made.
 
 <p align="center">
-  <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/svg/arrow.svg" />
+  <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/svg/arrrow.svg" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/svg/arrow_white.svg" />
+  <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/svg/arrrow_white.svg" />
 </p>
 
 * A clock. It tells time.
