@@ -1,3 +1,40 @@
+
+
+https://github.com/user-attachments/assets/5a7f1507-39f3-46e1-b10d-4e083d7ae4e3
+
+
+https://github.com/user-attachments/assets/2d06d727-a3cf-4017-8590-c24428c28ada
+
+
+https://github.com/user-attachments/assets/4782862e-fc86-40f8-9c3e-0cb74552f9e7
+
+
+https://github.com/user-attachments/assets/a432fdbe-4a27-43e1-a75e-7c9ccbc03224
+
+
+https://github.com/user-attachments/assets/8df2d310-0858-4a8d-a82a-fa24cb8e6d4b
+
+
+https://github.com/user-attachments/assets/48e434fb-e230-4338-b33f-4431d74165c7
+
+
+https://github.com/user-attachments/assets/d51ccb0b-44f9-45da-901a-9fb3f16280f0
+
+
+https://github.com/user-attachments/assets/84d4d4da-06e3-404f-86a3-ffc478980226
+
+
+https://github.com/user-attachments/assets/13dba466-342e-444c-b3c0-d91ffa85172c
+
+
+https://github.com/user-attachments/assets/8c226172-a91c-4de7-b8b0-7e45f367509d
+
+
+https://github.com/user-attachments/assets/eeedd380-ccc4-40c1-a379-981f4d5a151c
+
+
+https://github.com/user-attachments/assets/b1621941-aa81-4c43-8f83-219d9f069345
+
 ## 3D design
 
 ## Hardware design
@@ -130,6 +167,9 @@ The solution, reduce the quality of the image to PUT RESOLUTION HERE. This solve
 ADD VIDEOS HERE
 
 #### Building the Webpage 
+
+https://github.com/user-attachments/assets/bdc2b9ee-cf8c-4cb9-b3ad-72d9238b028d
+
 
 I will not enter into much detail in this section because most of the stuff is basic html and CSS, but to do a recap here are the most important parts:
 
