@@ -120,6 +120,32 @@ I will not enter into much detail in this section because most of the stuff is b
 
 The Webpage may not render perfectly because of your screen size or even browser, id you want to fix this then change the CSS values to your own liking.
 
+### Controlling the robot
+
+With everything else done we reach the end of our destination and the only thing missing is to move the robot.
+
+First we need to define the actions that the robot will be capable of doing and in our cade we went with the basics:
+
+1. STOP: Stops the robot
+2. FWD: goes forward
+3. BWD: goes backwards
+4. ROT CLK: rotates clockwise 
+5. ROT ICLK: rotates counterclockwise
+
+With this we create the actions buttons in the frontend and in the backend we tell the websocket to listen to that actions
+
+ADD CODE HERE
+
+The last part will be to execure the requested action in a loop until the user changes it and what better way to do it than using a switch case in our main loop.
+
+### Moving the Robot
+
+The first approach at moving it was using the Otto library as this robot is similar in shape to that one, and after calibrating the motors manually it "worked". It was not the best movement but at the very least it was finally moving. The code can be found ADD LINK HERE.
+
+ADD VIDEOS HERE
+
+But we wanted to move a litrlw bit more fluidly so our next objective was to make the robot move as the one it is based on, the Otto Ninja.
+
 ### Videos to add later
 
 ![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/Test1.mp4)
