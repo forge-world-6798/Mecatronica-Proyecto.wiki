@@ -52,7 +52,5 @@ Still, sometimes the servos would give out and not move enough, so a small chang
 
 
 ## Software development
-![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/camDevSecond1.mp4)
-
-![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/camDevSecond1.mp4)
+![Watch the video](https://i.sstatic.net/Vp2cE.png)](https://youtu.be/vt5fpE0bzSY)
 ## Tests
