@@ -53,10 +53,23 @@ Still, sometimes the servos would give out and not move enough, so a small chang
 
 ## Software development
 
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=5yLzZikS15k">
-         <img src="https://img.youtube.com/vi/5yLzZikS15k/0.jpg" style="width:100%;">
-      </a>
-</div>
+
+### Videos to add later
+
+![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/Test1.mp4)
+![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/camDevSecond1.mp4)
+![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/camDevSecond2.mp4)
+![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/devCamera1.mp4)
+![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/devCamera2.mp4)
+![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/devCamera3.mp4)
+![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/devCamera4.mp4)
+![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/videoTesting1.mp4)
+![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/videoTesting2.mp4)
+![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/videoTesting3.mp4)
+![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/videoTesting4.mp4)
+![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/videoTesting5.mp4)
+![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/videoTesting6.mp4)
+![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/videoTesting7.mp4)
+
 
 ## Tests
