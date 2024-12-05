@@ -71,9 +71,11 @@ And start it with the next lines:
 
 CODE HERE
 
-### Control It from a Webpage
+### Control it from a Webpage
 
+Now we know how to connect to the ESP32 from a computer or phone without using a cable, but nothing happens when we do it.
 
+In order to display something we will need to use HTML and CSS to create the basic frontend and then JavaScript to send data to the ESP32 and to increase that basic functionality.
 
 ### Videos to add later
 
