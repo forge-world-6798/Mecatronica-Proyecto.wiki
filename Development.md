@@ -26,15 +26,6 @@ https://github.com/user-attachments/assets/84d4d4da-06e3-404f-86a3-ffc478980226
 
 https://github.com/user-attachments/assets/13dba466-342e-444c-b3c0-d91ffa85172c
 
-
-https://github.com/user-attachments/assets/8c226172-a91c-4de7-b8b0-7e45f367509d
-
-
-https://github.com/user-attachments/assets/eeedd380-ccc4-40c1-a379-981f4d5a151c
-
-
-https://github.com/user-attachments/assets/b1621941-aa81-4c43-8f83-219d9f069345
-
 ## 3D design
 
 ## Hardware design
@@ -90,11 +81,11 @@ Still, sometimes the servos would give out and not move enough, so a small chang
 
 ## Software development
 
-Our objective was to control the robot remotely and notbwith a controller attached that is why we bought the ESP32 board.
+Our objective was to control the robot remotely and not with a controller attached that is why we bought the ESP32 board.
 
 ### Connectivity
 
-With that in mind we arrive at our first decisión: use Bluetooth or Wifi. If we use Bluetooth we can attach a Bluetooth controller and call it a day, but that way it is really difficult to work with the camera. So in reality we only had one choice from the start, to use WiFi.
+With that in mind we arrive at our first decission: use Bluetooth or Wifi. If we use Bluetooth we can attach a Bluetooth controller and call it a day, but that way it is really difficult to work with the camera. So in reality we only had one choice from the start, to use WiFi.
 
 Now going with the WiFi router we have to decide again between 2 possible options: connect to an existing WiFi or create an access point in the ESP32. Both options are valid, but the first one comes with a big drawback for us, and that is the necessity to flash the ESP32 whenever we switch places and also that we cannot connect to the university wifi without a lot of hassle.
 
@@ -134,21 +125,21 @@ Now we know how to connect to the ESP32 from a computer or phone without using a
 
 In order to display something we will need to use HTML and CSS to create the basic frontend and then JavaScript to send data to the ESP32 and to increase that basic functionality.
 
-Thankfully there are múltiple examples of how to control a motor from a Webpage
+Thankfully there are multiple examples of how to control a motor from a Webpage
+
+https://github.com/user-attachments/assets/b1621941-aa81-4c43-8f83-219d9f069345
+
+or how to display the camera image
 
 VIDEO HERE
 
-or how to display the camera imagen
+After trying multiple examples we reached the conclussion that none of them were what we were looking for, ones because they were not expandable at all and others because of the sheer amount of lines of code required (more than 3.000). So we just took some ideas from here and there, like the ability to rotate the image in the Webpage and not in the ESP32.
 
-VIDEO HERE
-
-After trying multiple examples we reached the conclusión that none of them were what we were looking for, ones because they were not expandible at all and others because of the sheer amount of lines of code required (more than 3.000). So we just took some ideas from here and there, like the ability to rotate the imagen in the Webpage and not in the ESP32.
-
-Looking for something simple and asyncronous we found that AsyncronousWebsockets was what we wanted, because they can be implemented in just a couple of lines of code and is "infinitely" expandible and also can be connected to the frontend just as simple.
+Looking for something simple and asyncronous we found that AsyncronousWebsockets was what we wanted, because they can be implemented in just a couple of lines of code and is "infinitely" expandable and also can be connected to the frontend just as simple.
 
 Now with the ability to send data from the ESP32 to the Webpage we can start to try to display an image.
 
-#### The camera nighmare
+#### The camera nightmare
 
 As the title says this was not fun. Using the example code worked perfectly but it was really complicated and long, and as we did not need to focus a lot on the software part we decided to not use that approach, because with it we would have been limited to only show the camera or spend weeks trying to paint stuff on top.
 
@@ -164,7 +155,9 @@ One issue that you may have thought off is that "can the ESP32 send HD image at 
 
 The solution, reduce the quality of the image to PUT RESOLUTION HERE. This solves most of the problems, but if the WiFi connection fails a bit the frontend image can flicker because of images being corrupt. This can be seen in the videos below.
 
-ADD VIDEOS HERE
+https://github.com/user-attachments/assets/8c226172-a91c-4de7-b8b0-7e45f367509d
+
+https://github.com/user-attachments/assets/eeedd380-ccc4-40c1-a379-981f4d5a151c
 
 #### Building the Webpage 
 
