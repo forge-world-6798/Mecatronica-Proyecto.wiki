@@ -57,7 +57,7 @@ Our objective was to control the robot remotely and notbwith a controller attach
 
 With that in mind we arrive at our first decisión: use Bluetooth or Wifi. If we use Bluetooth we can attach a Bluetooth controller and call it a day, but that way it is really difficult to work with the camera. So in reality we only had one choice from the start, to use WiFi.
 
-Now with 
+Now going with the WiFi router we have to decide again between 2 possible options: connect to an existing WiFi or create an access point in the ESP32. Both options are valid, but the first one comes with a big drawback for us, and that is the necessity to flash the ESP32 whenever we switch places and also that we cannot connect to the university wifi without a lot of hassle.
 
 
 ### Videos to add later
