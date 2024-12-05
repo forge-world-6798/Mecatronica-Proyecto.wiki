@@ -89,6 +89,26 @@ After trying multiple examples we reached the conclusión that none of them were
 
 Looking for something simple and asyncronous we found that AsyncronousWebsockets was what we wanted, because they can be implemented in just a couple of lines of code and is "infinitely" expandible and also can be connected to the frontend just as simple.
 
+Now with the ability to send data from the ESP32 to the Webpage we can start to try to display an image.
+
+#### The camera nighmare
+
+As the title says this was not fun. Using the example code worked perfectly but it was really complicated and long, and as we did not need to focus a lot on the software part we decided to not use that approach, because with it we would have been limited to only show the camera or spend weeks trying to paint stuff on top.
+
+Then the next approach was to use image, this may not be the best approach but it works as demonstrated in Unibotics.
+
+Now the pipeline was as follows:
+
+Frontend request photo -> Backend websocket recieves (Take photo) -> Takes photo and convertd it to base64 -> Sends the photo to the Frontend -> Frontend decodes it and sets it as the background -> Repeat every 100 ms
+
+One issue that you may have thought off is that "can the ESP32 send HD imagen at 10 FPS?". And the answer is no, not even close. Using the example code it is capable of doing it but with the images approach it cannot.
+
+The solution, reduce the quality of the image to PUT RESOLUTION HERE. This solves most of the problems, but if the WiFi connection fails a bit the frontend image can flicker because of images being corrupt. This can be seen in the videos below.
+
+ADD VISEOS HERE
+
+
+
 ### Videos to add later
 
 ![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/Test1.mp4)
