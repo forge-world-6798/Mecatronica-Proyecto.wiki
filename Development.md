@@ -53,6 +53,12 @@ Still, sometimes the servos would give out and not move enough, so a small chang
 
 ## Software development
 
+Our objective was to control the robot remotely and notbwith a controller attached that is why we bought the ESP32 board.
+
+With that in mind we arrive at our first decisión: use Bluetooth or Wifi. If we use Bluetooth we can attach a Bluetooth controller and call it a day, but that way it is really difficult to work with the camera. So in reality we only had one choice from the start, to use WiFi.
+
+Now with 
+
 
 ### Videos to add later
 
