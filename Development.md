@@ -183,9 +183,37 @@ First we need to define the actions that the robot will be capable of doing and 
 
 With this we create the actions buttons in the frontend and in the backend we tell the websocket to listen to that actions
 
-ADD CODE HERE
+* Structure of a button in html
 
-The last part will be to execure the requested action in a loop until the user changes it and what better way to do it than using a switch case in our main loop.
+```html
+    <div
+      id="bt5"
+      class="button"
+      onclick="document.getElementById('bt5').classList.toggle('selected');
+      document.getElementById('bt1').classList.remove('selected');
+      document.getElementById('bt2').classList.remove('selected');
+      document.getElementById('bt3').classList.remove('selected');
+      document.getElementById('bt4').classList.remove('selected');
+      var xhr = new XMLHttpRequest();xhr.open('POST', '/my_action', true);xhr.send();"
+    >
+      <div class="text">
+        MY_ACTION
+      </div>
+    </div>
+```
+
+* Backend code to receive that action
+
+```c
+void my_action(AsyncWebServerRequest *request) {
+  Serial.println("My Action");
+  do_action = MY_ACTION;
+}
+
+server.on("/my_action", HTTP_POST, my_action);
+```
+
+The last part will be to execute the requested action in a loop until the user changes it and what better way to do it than using a switch case in our main loop.
 
 ### Moving the Robot
 
