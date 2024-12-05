@@ -107,7 +107,18 @@ The solution, reduce the quality of the image to PUT RESOLUTION HERE. This solve
 
 ADD VISEOS HERE
 
+#### Building the Webpage 
 
+I will not enter into much detail in this section because most of the stuff is basic html and CSS, but to do a recap here are the most importants parts:
+
+* The camera image is the background and a JS script updates it every 0.1 seconds
+* On top of the image there is custom made svg that tries to simulate a camera visor. This svg can chage from white to black with a button.
+* A theme switcher button. Changes all black components to white and the opposite. It is also custom made.
+* A rotate image button that rotates the image 180 degrees. It is also custom made.
+* A clock. It tells time.
+* Action buttons that control what the robot does. They comunícate with the ESP32.
+
+The Webpage may not render perfectly because of your screen size or even browser, id you want to fix this then change the CSS values to your own liking.
 
 ### Videos to add later
 
