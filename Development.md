@@ -65,11 +65,31 @@ With all of this sorted out we can continue to program knowing that we are gonna
 
 We just set up the AP in the ESP32 as follows:
 
-CODE HERE
+```c
+const char* ssid = "WebWay";
+const char* password = "123456789";
+
+// Here we set the Ip
+IPAddress Ip(192, 168, 1, 1);
+IPAddress NMask(255, 255, 255, 0);
+
+// Create AsyncWebServer object on port 80
+AsyncWebServer server(80);
+```
 
 And start it with the next lines:
 
-CODE HERE
+```c
+  // Connect to Wi-Fi
+  WiFi.mode(WIFI_AP);
+  WiFi.softAP(ssid, password);
+  delay(100);
+  WiFi.softAPConfig(Ip, Ip, NMask);
+
+  // Print ESP32 Local IP Address
+  Serial.print("IP Address: http://");
+  Serial.println(WiFi.softAPIP());
+```
 
 ### Control it from a Webpage
 
