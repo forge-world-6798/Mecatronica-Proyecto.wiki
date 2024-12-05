@@ -238,12 +238,14 @@ But we wanted to move a little bit more fluidly so our next objective was to mak
 
 A big problem was that the Otto Ninja does not use any piece that we use, the motors are different, the controller is different and even the batteries. We tried using the movements defined in an example inside the Otto Ninja repository but after adapting all the code our calibration values were way off and the robot did not move at all because of the lack of weight and the ever changing weight distribution. Also it did not help that one motor decided to work randomly.
 
-https://github.com/user-attachments/assets/a432fdbe-4a27-43e1-a75e-7c9ccbc03224
+https://github.com/user-attachments/assets/2f5e9c37-5de8-4263-a467-6501490db1bb
 
-https://github.com/user-attachments/assets/8df2d310-0858-4a8d-a82a-fa24cb8e6d4b
+https://github.com/user-attachments/assets/41a262c8-3fc4-464e-8fa4-aa3d37f32e97
 
 After printing the final pieces, putting everything in place and changing that pesky motor we calibrated everything properly until it worked.
 
-ADD VIDEOS HERE
+https://github.com/user-attachments/assets/a432fdbe-4a27-43e1-a75e-7c9ccbc03224
+
+https://github.com/user-attachments/assets/8df2d310-0858-4a8d-a82a-fa24cb8e6d4b
 
 ## Tests
