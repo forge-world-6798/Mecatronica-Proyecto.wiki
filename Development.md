@@ -146,6 +146,15 @@ ADD VIDEOS HERE
 
 But we wanted to move a litrlw bit more fluidly so our next objective was to make the robot move as the one it is based on, the Otto Ninja.
 
+A big problem was that the Otto Ninja does not use any piece that we use, the motors are different, the controller is different and even the batteries. We tried using the movements defined in an example inside the Otto Ninja repository but after adapting all the code our calibration values were way off and the robot did not move at all because of the lack of weight and the everchanging weight distribution. Also it did not help that one motor decided to work randomly.
+
+ADD VIDEOS HERE
+
+After printing the final pieces, putting everything in place and changong that pesky motor we calibrated everything properly until it worked.
+
+ADD VIDEOS HERE
+
+
 ### Videos to add later
 
 ![Video](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/Test1.mp4)
