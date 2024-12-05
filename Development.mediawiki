@@ -52,5 +52,7 @@ Still, sometimes the servos would give out and not move enough, so a small chang
 
 
 ## Software development
-[![asciicast](https://asciinema.org/a/113463.png)](https://asciinema.org/a/113463)
+
+[[File:https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/videos/camDevSecond1.mp4|640px|center]]
+
 ## Tests
