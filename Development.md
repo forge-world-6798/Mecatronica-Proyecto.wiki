@@ -52,5 +52,5 @@ Still, sometimes the servos would give out and not move enough, so a small chang
 
 
 ## Software development
-![Watch the video](https://i.sstatic.net/Vp2cE.png)](https://youtu.be/vt5fpE0bzSY)
+[![asciicast](https://asciinema.org/a/113463.png)](https://asciinema.org/a/113463)
 ## Tests
