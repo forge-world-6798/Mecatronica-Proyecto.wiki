@@ -36,20 +36,45 @@ Seeing this, we pivoted to using a portable phone battery, which already has the
 ### Building the final version
 #### 3D Printing
 
-After receiving the new designs for the body we once again printed them with the same parameters, and encountered no problems.
+After receiving the new designs for the body we once again printed them with the same parameters.
+
 [ADD CURA SCREENSHOT]
+
+But this was too long a wait, so we started to play with the slicer settings. After raising the printing temperature and speeding up the motors, we dropped down the printing time, while maintaining a certain level of confidence that it would print correctly.
+
+[ADD CURA SCREENSHOT]
+
+[ADD PRINTED RESULT PICTURE]
+
 #### Painting
 
 This step is optional, but to more closely resemble the original inspiration for the project we used an airbrush and a couple miniature painting techniques to give a coat of paint to the boring plastic.
 
-[ADD PROGRESS PICTURE] [ADD FINISHED PICTURE]
+First we decided on a color scheme, and since we had a can of black primer on hand we went with the black templars. Their color scheme is convenient and hides printing imperfections. These were our references.
+
+[ADD REFERENCE PHOTOS]
+
+After priming black, we printed some stencils to add the details of the templar's cross, and painted parts in white and metallic.
+
+[ADD PROGRESS PICTURE] 
+
+With all the painting done we moved to the weathering with a drybrush of metallic paint; and adding the purity seals (the prayer papers waxed and wax stamps that are on the reference pictures).
+
+[Picture]
+
+To make these we used painters tape as weathered paper and red dyed hot glue as the wax.
+
+[ADD FINISHED PICTURE]
 
 #### Upgrading the PCB
 
-Still, sometimes the servos would give out and not move enough, so a small change was made to the board to use two power sources, one for the ESP, and one for the servos with higher voltage.
+Still, sometimes the servos would give out and not move enough, so a small change was made to the board to add a condenser, to hopefully fix the drops in voltage that would stall the motors.
 
 [ADD CIRCUIT IMAGE][ADD PERFBOARD PHOTOS]
 
+This seemed to work, so we moved on from the first prototype board to our final board. This time using a double sided perfboard and a better division of space, we managed to cram the same components into a smaller form factor, allowing us more freedom in the design.
+
+[ADD IKER'S BOARD]
 
 ## Software development
 
