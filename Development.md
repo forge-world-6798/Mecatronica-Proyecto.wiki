@@ -18,7 +18,7 @@ It took two prints, one for the body and one for the wheels. We recommend printi
 [ADD CURA SCREENSHOT]
 #### Assembly
 
-To build the project we just follow the instructions of the otto project [ADD LINK] as they are concise and well laid out. 
+To build the project we just follow the instructions of the [otto project](https://github.com/OttoDIY/OttoNinja) as they are concise and well laid out. 
 
 [ADD PDF SCREENSHOT]
 #### Building a PCB
