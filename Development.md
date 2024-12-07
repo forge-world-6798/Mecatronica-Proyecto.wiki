@@ -15,36 +15,41 @@
 To start working on the project we first printed the standard version of the otto ninja.
 It took two prints, one for the body and one for the wheels. We recommend printing without supports and with default infill.
 
-[ADD CURA SCREENSHOT]
+![image](https://github.com/user-attachments/assets/453ee1d9-863e-4b07-a6a6-a234f336afe7)
 #### Assembly
 
 To build the project we just follow the instructions of the [otto project](https://github.com/OttoDIY/OttoNinja) as they are concise and well laid out. 
 
-[ADD PDF SCREENSHOT]
+![image](https://github.com/user-attachments/assets/6e4bf0d3-2aa6-4c9a-9a9b-846fa97c27b8)
+
 #### Building a PCB
 
 To more power the ESP board and to connect all the components easily we decided to build our own PCB, this was however a lengthier process than originally expected.
 
 Our first plan to power the board was to use a 9V battery and a circuit like this to drop down the voltage to 5V. But testing on a breadboard proved that the amperage was not enough to power the board, much less to power the board and motors as originally planned.
 
-[ADD CIRCUIT IMAGE][ADD BREADBOARD IMAGE]
+[ADD VIDEOS]
+![image](https://github.com/user-attachments/assets/af628208-eb63-4590-be19-aa3839cf5dd8)
+
 
 Seeing this, we pivoted to using a portable phone battery, which already has the required voltage and simplifies the wiring. This is the perfboard we made after this change.
 
-[ADD CIRCUIT IMAGE][ADD PERFBOARD PHOTOS]
+[ADD CIRCUIT IMAGE]
+![image](https://github.com/user-attachments/assets/3d0c0503-8389-4f25-8608-20fff5399d45)
 
 ### Building the final version
 #### 3D Printing
 
 After receiving the new designs for the body we once again printed them with the same parameters.
 
-[ADD CURA SCREENSHOT]
+![image](https://github.com/user-attachments/assets/1b7c834c-75d2-4d1f-9663-432d37c3fdb7)
+
 
 But this was too long a wait, so we started to play with the slicer settings. After raising the printing temperature and speeding up the motors, we dropped down the printing time, while maintaining a certain level of confidence that it would print correctly.
 
-[ADD CURA SCREENSHOT]
+![image](https://github.com/user-attachments/assets/3e28d804-5cf9-4526-877e-adb15b127afa)
+![image](https://github.com/user-attachments/assets/a6f12d67-3665-4640-a11d-67e8fbe64d8f)
 
-[ADD PRINTED RESULT PICTURE]
 
 #### Painting
 
@@ -52,29 +57,33 @@ This step is optional, but to more closely resemble the original inspiration for
 
 First we decided on a color scheme, and since we had a can of black primer on hand we went with the black templars. Their color scheme is convenient and hides printing imperfections. These were our references.
 
-[ADD REFERENCE PHOTOS]
+![image](https://github.com/user-attachments/assets/0998ecd8-c590-4e57-b9f3-bd397b913355)
+![image](https://github.com/user-attachments/assets/f28ca98c-c5d8-41a9-a5c9-098ec289c7ed)
 
 After priming black, we printed some stencils to add the details of the templar's cross, and painted parts in white and metallic.
 
-[ADD PROGRESS PICTURE] 
+![image](https://github.com/user-attachments/assets/9dbd1e80-04b6-43f6-889d-4f424ea21ca7)
+![image](https://github.com/user-attachments/assets/253418ce-388c-4aa1-bff6-373cc6e119a9)
+![image](https://github.com/user-attachments/assets/d21c2b87-f927-4c8a-a510-6a76ebb5d773)
 
 With all the painting done we moved to the weathering with a drybrush of metallic paint; and adding the purity seals (the prayer papers waxed and wax stamps that are on the reference pictures).
 
-[Picture]
+![image](https://github.com/user-attachments/assets/566771a8-b11e-4e98-9568-a1bb5ace691e)
 
 To make these we used painters tape as weathered paper and red dyed hot glue as the wax.
 
-[ADD FINISHED PICTURE]
+![image](https://github.com/user-attachments/assets/d4783e57-c1ec-4656-a060-462bee0e4261)
+![image](https://github.com/user-attachments/assets/2b574c6a-88ac-46fb-8c0c-3fa597583b5e)
 
 #### Upgrading the PCB
 
 Still, sometimes the servos would give out and not move enough, so a small change was made to the board to add a condenser, to hopefully fix the drops in voltage that would stall the motors.
 
-[ADD CIRCUIT IMAGE][ADD PERFBOARD PHOTOS]
+![image](https://github.com/user-attachments/assets/39130138-c4c4-4d41-b352-e2da839726f8)
 
 This seemed to work, so we moved on from the first prototype board to our final board. This time using a double sided perfboard and a better division of space, we managed to cram the same components into a smaller form factor, allowing us more freedom in the design.
 
-[ADD IKER'S BOARD]
+![image](https://github.com/user-attachments/assets/2fed2ae9-296f-4933-ba69-d93f7a80a442)
 
 ## Software development
 
