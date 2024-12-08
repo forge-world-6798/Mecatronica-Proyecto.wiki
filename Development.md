@@ -38,6 +38,11 @@ Seeing this, we pivoted to using a portable phone battery, which already has the
 ![image](https://github.com/user-attachments/assets/3d0c0503-8389-4f25-8608-20fff5399d45)
 
 ### Building the final version
+#### Designing
+![Screenshot from 2024-12-08 20-02-37](https://github.com/user-attachments/assets/8674b043-469d-4dd4-b0cb-fb2c6cda6ebc)
+![Screenshot from 2024-12-08 20-06-46](https://github.com/user-attachments/assets/cf08ab7c-1e99-437a-bb5d-c2daa399c594)
+
+
 #### 3D Printing
 
 After receiving the new designs for the body we once again printed them with the same parameters.
