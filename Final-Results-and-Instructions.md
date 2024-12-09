@@ -5,7 +5,8 @@
 |Item|Price|
 |---|---|
 |Breadboard double faced 90x70 mm|2,15€|
-|Tin|0€|
+|ESP32-CAM|12€|
+|9g Servomotors|1.87€/unit|
 |Wires|0€|
 |Condenser|0€|
 |Tin|0€|
