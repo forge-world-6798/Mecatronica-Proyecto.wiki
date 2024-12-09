@@ -41,12 +41,7 @@ Seeing this, we pivoted to using a portable phone battery, which already has the
 
 ### [escribir titulo que pegue más]
 #### Designing 📐
-In order of achieving the objective of covering the body and the electronics and making the robot resemble the original idea, we designed a simple cover piece with the shape of a dreadnought's main body:
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/cf08ab7c-1e99-437a-bb5d-c2daa399c594" alt="part 1" width="45%">
-  <img src="https://github.com/user-attachments/assets/3f618f7a-5660-4565-a5ee-b72d4cce3773" alt="part 2" width="45%">
-</p>
+In order of achieving the objective of covering the body and the electronics and making the robot resemble the original idea, we designed a simple cover piece with the shape of a dreadnought's main body. This decision posed a problem, as we didn't now how much space we had to save inside of the head for all the electronics we wanted to fit in, so we designed a tight belt to go around the otto's body in order to hold the dreadnought head.
 
 For the design of this two parts the software used were [*Blender*](https://www.blender.org/) in the start, because is the tool we are more familiar with and it give us the possibility of creating the body in a more artistic way, and then the parts were modified in [*FreeCad*](https://www.freecad.org/index.php?lang=es_ES) to empty the solid body and make the holes for the camera and battery wire.
 
@@ -57,6 +52,13 @@ For the design of this two parts the software used were [*Blender*](https://www.
 
 
 > To change a file from *.Stl* to a FreeCad file we used this tutorial: [Stl2FreeCad](https://foro.bilbaomakers.org/viewtopic.php?t=87#:~:text=Ocultamos%20el%20objeto%20original%20importado,podremos%20hacer%20cosas%20en%20Freecad)
+
+We also used Freecad to make the blueprints of the parts using the tool TechDraw.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cf08ab7c-1e99-437a-bb5d-c2daa399c594" alt="part 1" width="45%">
+  <img src="https://github.com/user-attachments/assets/3f618f7a-5660-4565-a5ee-b72d4cce3773" alt="part 2" width="45%">
+</p>
 
 #### 3D Printing
 
