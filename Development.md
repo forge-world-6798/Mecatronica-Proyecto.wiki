@@ -1,9 +1,11 @@
-## 3D design
+[titulo/nombre pryecto aun a decidir]
 
-[YAP HERE]
+<p align="center">
+  <img src="" width="50%">
+</p>
 
-## Hardware design
-### Materials Used
+## Hardware design 🔨
+### Materials Used 📋
 - ESP32CAM
 - 9gServos
 - Perfboard
@@ -35,19 +37,30 @@ Our first plan to power the board was to use a 9V battery and a circuit like thi
 
 Seeing this, we pivoted to using a portable phone battery, which already has the required voltage and simplifies the wiring. This is the perfboard we made after this change.
 
-[ADD CIRCUIT IMAGE]
 ![image](https://github.com/user-attachments/assets/3d0c0503-8389-4f25-8608-20fff5399d45)
 
-### Building the final version
-#### Designing
+### [escribir titulo que pegue más]
+#### Designing 📐
 In order of achieving the objective of covering the body and the electronics and making the robot resemble the original idea, we designed a simple cover piece with the shape of a dreadnought's main body:
-![Screenshot from 2024-12-09 11-39-13](https://github.com/user-attachments/assets/3f618f7a-5660-4565-a5ee-b72d4cce3773)
-![Screenshot from 2024-12-08 20-06-46](https://github.com/user-attachments/assets/cf08ab7c-1e99-437a-bb5d-c2daa399c594)
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cf08ab7c-1e99-437a-bb5d-c2daa399c594" alt="part 1" width="45%">
+  <img src="https://github.com/user-attachments/assets/3f618f7a-5660-4565-a5ee-b72d4cce3773" alt="part 2" width="45%">
+</p>
+
+For the design of this two parts the software used were [*Blender*](https://www.blender.org/) in the start, because is the tool we are more familiar with and it give us the possibility of creating the body in a more artistic way, and then the parts were modified in [*FreeCad*](https://www.freecad.org/index.php?lang=es_ES) to empty the solid body and make the holes for the camera and battery wire.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d4b77ed6-5356-44fa-8e73-838688c62857" alt="Blender file" width="41.5%">
+  <img src="https://github.com/user-attachments/assets/a06773c2-8996-4e42-84a5-585e84752e53" alt="FreeCad" width="45%">
+</p>
+
+
+> To change a file from *.Stl* to a FreeCad file we used this tutorial: [Stl2FreeCad](https://foro.bilbaomakers.org/viewtopic.php?t=87#:~:text=Ocultamos%20el%20objeto%20original%20importado,podremos%20hacer%20cosas%20en%20Freecad)
 
 #### 3D Printing
 
-After receiving the new designs for the body we once again printed them with the same parameters.
+After finish the new designs for the body we once again printed them with the same parameters.
 
 ![image](https://github.com/user-attachments/assets/1b7c834c-75d2-4d1f-9663-432d37c3fdb7)
 
@@ -58,7 +71,7 @@ But this was too long a wait, so we started to play with the slicer settings. Af
 ![image](https://github.com/user-attachments/assets/a6f12d67-3665-4640-a11d-67e8fbe64d8f)
 
 
-#### Painting
+#### Painting 🎨
 
 This step is optional, but to more closely resemble the original inspiration for the project we used an airbrush and a couple miniature painting techniques to give a coat of paint to the boring plastic.
 
@@ -82,7 +95,7 @@ To make these we used painters tape as weathered paper and red dyed hot glue as 
 ![image](https://github.com/user-attachments/assets/d4783e57-c1ec-4656-a060-462bee0e4261)
 ![image](https://github.com/user-attachments/assets/2b574c6a-88ac-46fb-8c0c-3fa597583b5e)
 
-#### Upgrading the PCB
+#### Upgrading the PCB 🆕
 
 Still, sometimes the servos would give out and not move enough, so a small change was made to the board to add a condenser, to hopefully fix the drops in voltage that would stall the motors.
 
@@ -92,9 +105,14 @@ This seemed to work, so we moved on from the first prototype board to our final 
 
 ![image](https://github.com/user-attachments/assets/2fed2ae9-296f-4933-ba69-d93f7a80a442)
 
-But, [ADD THIRD BOARD]
+But, this new board was made using the first one as reference and then when we tested it with the body we designed the cam from the ESP32 was not aligned with the hole because the orientation of the board was upside down. For this reason we decided to make a new one. This third board has a more clean wiring and the space used is reduced again.
 
-## Software development
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8364e3b2-3325-41d1-abd2-e224863beda4" alt="front_board" width="43%">
+  <img src="https://github.com/user-attachments/assets/67aa9bf7-04b6-4f66-b0c5-194bb88563d7" alt="back_board" width="40%">
+</p>
+
+## Software development 💻
 
 Our objective was to control the robot remotely and not with a controller attached that is why we bought the ESP32 board.
 
