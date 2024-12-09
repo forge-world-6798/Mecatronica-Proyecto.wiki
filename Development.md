@@ -91,6 +91,8 @@ This seemed to work, so we moved on from the first prototype board to our final 
 
 ![image](https://github.com/user-attachments/assets/2fed2ae9-296f-4933-ba69-d93f7a80a442)
 
+But, [ADD THIRD BOARD]
+
 ## Software development
 
 Our objective was to control the robot remotely and not with a controller attached that is why we bought the ESP32 board.
