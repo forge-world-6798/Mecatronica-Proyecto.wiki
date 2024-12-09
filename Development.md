@@ -1,5 +1,7 @@
 ## 3D design
 
+[YAP HERE]
+
 ## Hardware design
 ### Materials Used
 - ESP32CAM
@@ -28,7 +30,6 @@ To more power the ESP board and to connect all the components easily we decided 
 
 Our first plan to power the board was to use a 9V battery and a circuit like this to drop down the voltage to 5V. But testing on a breadboard proved that the amperage was not enough to power the board, much less to power the board and motors as originally planned.
 
-[ADD VIDEOS]
 ![image](https://github.com/user-attachments/assets/af628208-eb63-4590-be19-aa3839cf5dd8)
 
 
