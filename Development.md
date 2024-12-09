@@ -1,7 +1,7 @@
 [titulo/nombre pryecto aun a decidir]
 
 <p align="center">
-  <img src="" width="50%">
+  <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/media/images/dread_final_photo.jpg" width="50%">
 </p>
 
 ## Hardware design 🔨
