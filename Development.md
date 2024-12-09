@@ -39,7 +39,7 @@ Seeing this, we pivoted to using a portable phone battery, which already has the
 
 ### Building the final version
 #### Designing
-![Screenshot from 2024-12-08 20-02-37](https://github.com/user-attachments/assets/8674b043-469d-4dd4-b0cb-fb2c6cda6ebc)
+![Screenshot from 2024-12-09 11-39-13](https://github.com/user-attachments/assets/3f618f7a-5660-4565-a5ee-b72d4cce3773)
 ![Screenshot from 2024-12-08 20-06-46](https://github.com/user-attachments/assets/cf08ab7c-1e99-437a-bb5d-c2daa399c594)
 
 
