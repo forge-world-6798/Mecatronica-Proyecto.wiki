@@ -4,7 +4,6 @@
 - [Página principal](Home)
 
 ## Documentación
-- [Development](Development)
 - [Hardware](Hardware)
 - [Software](Software)
 - [Results](Final%20Results%20and%20Instructions)
