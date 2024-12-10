@@ -39,4 +39,6 @@ To use this project you need to follow the next instructions
 4. Plug the ESP32 with a flasher board
 5. Select the ESP32 board inside the Arduino IDE
 6. Flash the selected code
-
+7. In your computer or smartphone select the WebWay WiFi and input the password (by default is 123456789)
+8. In your browser go to 192.168.1.1
+9. Enjoy
