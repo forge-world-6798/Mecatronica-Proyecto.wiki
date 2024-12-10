@@ -1,5 +1,5 @@
-### Building a prototype
-#### 3D Printing
+## Building a prototype
+### 3D Printing
 
 To start working on the project we first printed the standard version of the otto ninja.
 It took two prints, one for the body and one for the wheels. We recommend printing without supports and with default infill.
@@ -11,7 +11,7 @@ To build the project we just follow the instructions of the [otto project](https
 
 ![image](https://github.com/user-attachments/assets/6e4bf0d3-2aa6-4c9a-9a9b-846fa97c27b8)
 
-#### Building a PCB
+### Building a PCB
 
 To more power the ESP board and to connect all the components easily we decided to build our own PCB, this was however a lengthier process than originally expected.
 
@@ -24,8 +24,8 @@ Seeing this, we pivoted to using a portable phone battery, which already has the
 
 ![image](https://github.com/user-attachments/assets/3d0c0503-8389-4f25-8608-20fff5399d45)
 
-### [escribir titulo que pegue más]
-#### Designing 📐
+## [escribir titulo que pegue más]
+### Designing 📐
 In order of achieving the objective of covering the body and the electronics and making the robot resemble the original idea, we designed a simple cover piece with the shape of a dreadnought's main body. This decision posed a problem, as we didn't now how much space we had to save inside of the head for all the electronics we wanted to fit in, so we designed a tight belt to go around the otto's body in order to hold the dreadnought head.
 
 For the design of this two parts the software used were [*Blender*](https://www.blender.org/) in the start, because is the tool we are more familiar with and it give us the possibility of creating the body in a more artistic way, and then the parts were modified in [*FreeCad*](https://www.freecad.org/index.php?lang=es_ES) to empty the solid body and make the holes for the camera and battery wire.
@@ -45,7 +45,7 @@ We also used Freecad to make the blueprints of the parts using the tool TechDraw
   <img src="https://github.com/user-attachments/assets/3f618f7a-5660-4565-a5ee-b72d4cce3773" alt="part 2" width="45%">
 </p>
 
-#### 3D Printing
+### 3D Printing
 
 After finish the new designs for the body we once again printed them with the same parameters.
 
@@ -58,7 +58,7 @@ But this was too long a wait, so we started to play with the slicer settings. Af
 ![image](https://github.com/user-attachments/assets/a6f12d67-3665-4640-a11d-67e8fbe64d8f)
 
 
-#### Painting 🎨
+### Painting 🎨
 
 This step is optional, but to more closely resemble the original inspiration for the project we used an airbrush and a couple miniature painting techniques to give a coat of paint to the boring plastic.
 
@@ -82,7 +82,7 @@ To make these we used painters tape as weathered paper and red dyed hot glue as 
 ![image](https://github.com/user-attachments/assets/d4783e57-c1ec-4656-a060-462bee0e4261)
 ![image](https://github.com/user-attachments/assets/2b574c6a-88ac-46fb-8c0c-3fa597583b5e)
 
-#### Upgrading the PCB 🆕
+### Upgrading the PCB 🆕
 
 Still, sometimes the servos would give out and not move enough, so a small change was made to the board to add a condenser, to hopefully fix the drops in voltage that would stall the motors.
 
