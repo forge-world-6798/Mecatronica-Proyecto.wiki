@@ -1,6 +1,14 @@
 [ADD FINAL VIDEOS AND PHOTOS]
 [Explain how to use the bot]
 
+## Materials Used 📋
+- ESP32CAM
+- 9gServos
+- Perfboard
+- Connector pins
+- Multicolor wires
+- Bit of elbow grease
+
 ## Budget
 |Item|Price|
 |---|---|
