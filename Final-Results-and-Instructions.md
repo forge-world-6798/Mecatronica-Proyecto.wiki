@@ -19,3 +19,24 @@
 |450 mF Condenser|Repurposed from old boards|
 |TOTAL:| 21.63 € |
 
+## Software Instructions
+
+To use this project you need to follow the next instructions
+
+1. Install the [Arduino IDE](https://www.arduino.cc/en/software).
+2. Download the necessary libraries.
+
+* [AsyncTCP](https://github.com/dvarrel/AsyncTCP) by dvarrel
+* [ESP Async WebServer](https://github.com/mathieucarbou/ESPAsyncWebServer) by Me-No-Dev
+* [ESP32Servo](https://madhephaestus.github.io/ESP32Servo/annotated.html) by Kevin Harrington, John K. Bennet
+* [EspSoftwareSerial](https://github.com/plerup/espsoftwareserial/) by Dirk Kaar, Peter Lerup
+* [OttoDIYLib](https://github.com/OttoDIY/OttoDIYLib) by Otto DIY, Camilo Parra Palacio
+
+3. Select one of the available source codes that are found inside the src folder:
+* src: includes the movement using the Otto library
+* mov_a_mano: includes the movement done by hand. You may need to change the calibration parameters.
+
+4. Plug the ESP32 with a flasher board
+5. Select the ESP32 board inside the Arduino IDE
+6. Flash the selected code
+
