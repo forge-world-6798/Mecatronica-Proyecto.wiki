@@ -197,7 +197,7 @@ https://github.com/user-attachments/assets/2f5e9c37-5de8-4263-a467-6501490db1bb
 
 https://github.com/user-attachments/assets/41a262c8-3fc4-464e-8fa4-aa3d37f32e97
 
-After printing the final pieces, putting everything in place and changing that pesky motor we calibrated everything properly until it worked.
+After printing the final pieces, putting everything in place and changing that pesky motor we calibrated everything properly until it worked. In the end the movement done by hand did not work because of the size of the head, so we used the one provided by the Otto library
 
 https://github.com/user-attachments/assets/a432fdbe-4a27-43e1-a75e-7c9ccbc03224
 
