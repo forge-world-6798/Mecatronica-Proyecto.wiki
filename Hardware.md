@@ -92,9 +92,21 @@ This seemed to work, so we moved on from the first prototype board to our final 
 
 ![image](https://github.com/user-attachments/assets/2fed2ae9-296f-4933-ba69-d93f7a80a442)
 
-But, this new board was made using the first one as reference and then when we tested it with the body we designed the cam from the ESP32 was not aligned with the hole because the orientation of the board was upside down. For this reason we decided to make a new one. This third board has a more clean wiring and the space used is reduced again.
+But, this new board was made using the first one as reference and then when we tested it with the body we designed, the cam from the ESP32 was not aligned with the hole because the orientation of the board was upside down. For this reason we decided to make a new one. This third board has a more clean wiring and the space used is reduced again.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/8364e3b2-3325-41d1-abd2-e224863beda4" alt="front_board" width="43%">
   <img src="https://github.com/user-attachments/assets/67aa9bf7-04b6-4f66-b0c5-194bb88563d7" alt="back_board" width="40%">
 </p>
+
+
+
+### Power Suply
+
+The ESP32 used in the project needs a **5V** power supply the same as the servos. For this element of the robot at start we used the output from our laptops or a **5V** phone charger.
+
+We learned in different blogs and documentations that is better to add a different power supply for the board and other for the servos. The main idea was to use two *Lipo* batteries but due to budget and that we didn't have a way to connect them, we had to still use a phone powebank, wich has an output of **5V** and **2.1 Ah**.
+
+Furthermore, the wire we use is an old phone charger wire that is longer than expected and too much rigid, so it cause instability to the robot.
+
+[foto_de_cable_y_bateria]()
