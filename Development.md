@@ -1,9 +1,5 @@
 [titulo/nombre pryecto aun a decidir]
 
-<p align="center">
-  <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/media/images/dread_final_photo.jpg" width="50%">
-</p>
-
 ## Hardware design 🔨
 ### Materials Used 📋
 - ESP32CAM
