@@ -24,6 +24,10 @@ Seeing this, we pivoted to using a portable phone battery, which already has the
 
 ![image](https://github.com/user-attachments/assets/3d0c0503-8389-4f25-8608-20fff5399d45)
 
+![pcb1](https://github.com/user-attachments/assets/f4697393-4311-46e4-a7ad-2d71842f5727)
+
+![pcb2](https://github.com/user-attachments/assets/c572751c-0bbe-4722-8b4d-d5c066281061)
+
 ## Building our idea
 ### Designing 📐
 In order of achieving the objective of covering the body and the electronics and making the robot resemble the original idea, we designed a simple cover piece with the shape of a dreadnought's main body. This decision posed a problem, as we didn't now how much space we had to save inside of the head for all the electronics we wanted to fit in, so we designed a tight belt to go around the otto's body in order to hold the dreadnought head.
