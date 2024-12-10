@@ -26,9 +26,10 @@ Seeing this, we pivoted to using a portable phone battery, which already has the
 
 After making this prototype the idea was to design a pcb and order it, but after the designs were made, it ended up being way more expensive than we expected. We still used the designs as inspiration for the final versions of the board though.
 
-![pcb1](https://github.com/user-attachments/assets/f4697393-4311-46e4-a7ad-2d71842f5727)
-
-![pcb2](https://github.com/user-attachments/assets/c572751c-0bbe-4722-8b4d-d5c066281061)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f4697393-4311-46e4-a7ad-2d71842f5727" alt="pcb1" width="50%">
+  <img src="https://github.com/user-attachments/assets/c572751c-0bbe-4722-8b4d-d5c066281061" alt="pcb2" width="40%">
+</p>
 
 ## Building our idea
 ### Designing 📐
