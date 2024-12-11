@@ -20,7 +20,8 @@ https://github.com/user-attachments/assets/0bc1101b-383e-4a11-aef5-8923d0c4173e
 |9g Servomotors|1.87€/unit|
 |Wires |Repurposed from old cables|
 |450 mF Condenser|Repurposed from old boards|
-|TOTAL:| 21.63 € |
+|PLA used | 6.11 €|
+|TOTAL:| 27.74 € |
 
 ## Software Instructions 📃
 
