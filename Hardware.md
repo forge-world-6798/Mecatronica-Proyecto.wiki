@@ -114,7 +114,9 @@ The ESP32 used in the project needs a **5V** power supply the same as the servos
 
 We learned in different blogs and documentations that is better to add a different power supply for the board and other for the servos. The main idea was to use two *Lipo* batteries but due to budget and that we didn't have a way to connect them, we had to still use a phone powebank, wich has an output of **5V** and **2.1 Ah**.
 
-Furthermore, the wire we use is an old phone charger wire that is longer than expected and too much rigid, so it cause instability to the robot.
+Furthermore, the wire we use is an old phone charger wire that is longer than expected and too rigid, so it cause instability to the robot.
+
+This and the size of the battery made us make the decision of keeping the battery outside of the robot and using the length of the cable to increase the range of the robot evangelion style. 
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/af01adc5-4612-4d77-ab85-497e92d11593" alt="battery" width="50%">
