@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/0bc1101b-383e-4a11-aef5-8923d0c4173e
 - Multicolor wires
 - Bit of elbow grease
 
-## Budget
+## Budget 💶
 |Item|Price|
 |---|---|
 |Breadboard double faced 90x70 mm|2.15€|
@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/0bc1101b-383e-4a11-aef5-8923d0c4173e
 |450 mF Condenser|Repurposed from old boards|
 |TOTAL:| 21.63 € |
 
-## Software Instructions
+## Software Instructions 📃
 
 To use this project you need to follow the next instructions
 
@@ -45,3 +45,13 @@ To use this project you need to follow the next instructions
 7. In your computer or smartphone select the WebWay WiFi and input the password (by default is 123456789)
 8. In your browser go to 192.168.1.1
 9. Enjoy
+
+
+## Future Posible Upgrades ⏫
+
+* Use a more compact battery that fits into the robot.
+* Use two separate current inputs for ESP and servos.
+* Order the PCB instead of making it by hand.
+* Edit the shell to lower the inertia when moving.
+* Fusion of the "belt" and the main body.
+* Add the arm's servos
