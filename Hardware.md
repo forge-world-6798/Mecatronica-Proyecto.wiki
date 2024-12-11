@@ -116,4 +116,4 @@ We learned in different blogs and documentations that is better to add a differe
 
 Furthermore, the wire we use is an old phone charger wire that is longer than expected and too much rigid, so it cause instability to the robot.
 
-[foto_de_cable_y_bateria]()
+![battery](https://github.com/user-attachments/assets/af01adc5-4612-4d77-ab85-497e92d11593)
