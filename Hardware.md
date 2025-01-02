@@ -48,8 +48,8 @@ For the design of this two parts the software used were [*Blender*](https://www.
 We also used Freecad to make the blueprints of the parts using the tool TechDraw.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/cf08ab7c-1e99-437a-bb5d-c2daa399c594" alt="part 1" width="45%">
-  <img src="https://github.com/user-attachments/assets/3f618f7a-5660-4565-a5ee-b72d4cce3773" alt="part 2" width="45%">
+  <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/svg/carcasa.svg" alt="part 1" width="45%">
+  <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/svg/cinturon.svg" alt="part 2" width="45%">
 </p>
 
 ### 3D Printing
