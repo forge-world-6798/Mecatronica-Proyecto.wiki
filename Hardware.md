@@ -42,6 +42,10 @@ For the design of this two parts the software used were [*Blender*](https://www.
   <img src="https://github.com/user-attachments/assets/a06773c2-8996-4e42-84a5-585e84752e53" alt="FreeCad" width="45%">
 </p>
 
+<p align="center">
+  <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/3dCad/image.png" alt="Assembly">
+</p>
+
 
 > To change a file from *.Stl* to a FreeCad file we used this tutorial: [Stl2FreeCad](https://foro.bilbaomakers.org/viewtopic.php?t=87#:~:text=Ocultamos%20el%20objeto%20original%20importado,podremos%20hacer%20cosas%20en%20Freecad)
 
