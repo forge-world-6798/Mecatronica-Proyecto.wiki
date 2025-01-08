@@ -42,11 +42,6 @@ For the design of this two parts the software used were [*Blender*](https://www.
   <img src="https://github.com/user-attachments/assets/a06773c2-8996-4e42-84a5-585e84752e53" alt="FreeCad" width="45%">
 </p>
 
-<p align="center">
-  <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/3dCad/image.png" alt="Assembly">
-</p>
-
-
 > To change a file from *.Stl* to a FreeCad file we used this tutorial: [Stl2FreeCad](https://foro.bilbaomakers.org/viewtopic.php?t=87#:~:text=Ocultamos%20el%20objeto%20original%20importado,podremos%20hacer%20cosas%20en%20Freecad)
 
 We also used Freecad to make the blueprints of the parts using the tool TechDraw.
@@ -54,6 +49,12 @@ We also used Freecad to make the blueprints of the parts using the tool TechDraw
 <p align="center">
   <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/svg/carcasa.svg" alt="part 1" width="45%">
   <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/svg/cinturon.svg" alt="part 2" width="45%">
+</p>
+
+And also to create the assembly, that can be found [here](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/3dCad/ensamblaje.FCStd).
+
+<p align="center">
+  <img src="https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/3dCad/image.png" alt="Assembly">
 </p>
 
 ### 3D Printing
