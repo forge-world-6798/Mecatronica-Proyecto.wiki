@@ -31,6 +31,8 @@ After making this prototype the idea was to design a pcb and order it, but after
   <img src="https://github.com/user-attachments/assets/c572751c-0bbe-4722-8b4d-d5c066281061" alt="pcb2" width="40%">
 </p>
 
+The gerber files for the pcb can be found [here](https://github.com/forge-world-6798/Mecatronica-Proyecto/blob/main/pcb/pcb/pcb_gerber.zip).
+
 ## Building our idea
 ### Designing 📐
 In order of achieving the objective of covering the body and the electronics and making the robot resemble the original idea, we designed a simple cover piece with the shape of a dreadnought's main body. This decision posed a problem, as we didn't now how much space we had to save inside of the head for all the electronics we wanted to fit in, so we designed a tight belt to go around the otto's body in order to hold the dreadnought head.
